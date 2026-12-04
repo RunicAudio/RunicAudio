@@ -1,221 +1,200 @@
-﻿\<p align="center">
-&#x20; \<img src="README-images/AppLogo.png" alt="RunicAudio application logo" width="180">
-\</p>
+﻿![RunicAudio application logo](README-images/AppLogo.png)
 
-\<h1 align="center">RunicAudio\</h1>
+# RunicAudio
 
-\<p align="center">
-&#x20; \<strong>Music Technology · Software Development · Audio Engineering · Web Development\</strong>
-\</p>
+**Music Technology · Software Development · Audio Engineering · Web Development**
 
-\<p align="center">
-&#x20; Building practical software at the intersection of music, technology, and real-world problem solving.
-\</p>
+Building practical software at the intersection of music, technology, and real-world problem solving.
 
 ---
 
 ## About RunicAudio
 
-RunicAudio is my independent development space, where I bring together my interests in music technology, software engineering, audio, and web development.
+RunicAudio is my independent development space. It brings together my interests in music technology, software development, audio engineering, and web development.
 
-I'm a musician and music technology student with a growing focus on building useful, well-designed software. My work ranges from music-practice applications and audio tools to web-based management systems and websites for community organizations.
+I'm a musician and Music Technology student at the University of Maine at Augusta. My background in guitar, music production, and audio equipment influences the software I build and the problems I want to solve.
 
-I approach development as an opportunity to combine creative interests with practical engineering: identifying a problem, understanding the people who need a solution, and building something that makes their work easier.
+My work ranges from music-practice applications and audio tools to inventory management systems and websites for community organizations. Across these projects, I aim to build software that is useful, thoughtfully designed, and grounded in real needs.
 
-My current work is centered around four areas:
+My current focus is on four areas:
 
-- **Music Technology:** Developing tools that support musicians, music education, and creative workflows.
-- **Application Development:** Building desktop and web applications with practical, user-focused functionality.
-- **Web Development:** Creating and maintaining websites with an emphasis on usability, accessibility, and responsive design.
-- **Community Projects:** Contributing technical skills to organizations and projects that serve their communities.
+- **Music Technology:** Developing tools for musicians, music education, and creative workflows.
+- **Software Development:** Building desktop and web applications with practical functionality.
+- **Web Development:** Creating and maintaining accessible, responsive websites.
+- **Community Projects:** Applying technical skills to projects that support organizations and their communities.
 
 ---
 
-## Featured Projects
+# Featured Projects
 
-These four projects represent the main direction of my work and the areas I am most interested in developing further.
+These projects represent the main direction of my work and the areas I am most invested in developing.
 
-### 1. BRAGI — Music Practice & Ear Training
+## 1. BRAGI — Music Practice & Ear Training
 
-\<p align="center">
-&#x20; \<img src="README-images/Bragi_home.png" alt="BRAGI home screen" width="90%">
-\</p>
+![BRAGI home screen](README-images/Bragi_home.png)
 
 **BRAGI** is a desktop music-practice application designed to help guitarists and other fretted-string players develop their musical understanding through active practice.
 
-The project combines live audio input, pitch detection, music theory, ear training, and player progression in one application. It is an ongoing development project, with an emphasis on building a reliable audio pipeline and a structured learning experience.
+The application brings live audio input, pitch detection, music theory, ear training, and player progression into one environment. Its development involves both the musical side of the problem and the engineering required to make audio-based exercises responsive and reliable.
 
-**Key features include:**
+### Core Features
 
 - Live pitch detection and chromatic tuning.
 - Single-note, strummed-chord, and arpeggio training.
 - Contextual chord theory and musical explanations.
-- Progressive ear-training exercises.
+- Progressive ear-training exercises across four difficulty levels.
 - Support for guitar, bass, ukulele, baritone ukulele, and banjo.
 - Player profiles, practice statistics, achievements, and progression.
-- MIDI-based note and interval playback.
+- MIDI-based note, interval, and chord playback.
 
-**Application views**
+### Application Screens
 
-\<p align="center">
-&#x20; \<strong>Live Trainer\</strong>\<br>
-&#x20; \<img src="README-images/Bragi_trainer.png" alt="BRAGI live instrument trainer" width="90%">
-\</p>
+**Live Instrument Trainer**
 
-\<p align="center">
-&#x20; \<strong>Chromatic Tuner\</strong>\<br>
-&#x20; \<img src="README-images/Bragi_tuner.png" alt="BRAGI chromatic tuner" width="90%">
-\</p>
+![BRAGI live trainer](README-images/Bragi_trainer.png)
 
-\<p align="center">
-&#x20; \<strong>Ear Training\</strong>\<br>
-&#x20; \<img src="README-images/Bragi_ear_training.png" alt="BRAGI ear training interface" width="90%">
-\</p>
+**Chromatic Tuner**
 
-\<p align="center">
-&#x20; \<strong>Practice Analytics\</strong>\<br>
-&#x20; \<img src="README-images/Bragi_analytics.png" alt="BRAGI analytics interface" width="90%">
-\</p>
+![BRAGI chromatic tuner](README-images/Bragi_tuner.png)
 
-**Technology:** Python, Flet, NumPy, SciPy, SoundDevice, PortAudio, SQLite, pytest.
+**Ear Training**
 
-BRAGI is one of my largest ongoing projects. It gives me the opportunity to work across application architecture, digital signal processing, audio engineering, music theory, testing, and user-interface design.
+![BRAGI ear training](README-images/Bragi_ear_training.png)
 
-Repository: `RunicAudio/Bragi`
+**Practice Analytics**
+
+![BRAGI analytics](README-images/Bragi_analytics.png)
+
+**Technology:** Python, Flet, NumPy, SciPy, SoundDevice, PortAudio, SQLite, and pytest.
+
+BRAGI is one of my largest ongoing projects. It gives me the opportunity to work across application architecture, digital signal processing, audio engineering, music theory, automated testing, and interface design.
+
+**Repository:** [RunicAudio/Bragi](https://github.com/RunicAudio/Bragi)
 
 ---
 
-### 2. RadioTrack — Equipment & Inventory Management
+## 2. RadioTrack — Radio Equipment & Inventory Management
 
-\<p align="center">
-&#x20; \<img src="README-images/RadioTrack_Dashboard.png" alt="RadioTrack management dashboard" width="90%">
-\</p>
+![RadioTrack dashboard](README-images/RadioTrack_Dashboard.png)
 
-**RadioTrack** is an equipment and inventory management application developed around the needs of an operational organization.
+**RadioTrack** is an equipment and inventory management application developed around the operational needs of the Maine Department of Corrections.
 
-The project focuses on making equipment information easier to manage, monitor, and report. It brings inventory tracking, administrative tools, reporting, and dashboard-based visibility together in a centralized application.
+The project focuses on making equipment information easier to organize, monitor, and report. It brings inventory tracking, administrative tools, reporting, and dashboard-based visibility into a centralized application.
 
-**Key areas include:**
+### Key Areas
 
-- Equipment inventory and categorization.
-- Location and condition tracking.
-- Dashboard summaries and reporting.
+- Radio and equipment inventory management.
+- Equipment categorization, location, and condition tracking.
+- Dashboard summaries and data visualization.
 - User roles and access management.
 - Internal communication tools.
-- Database management and backup functionality.
+- Reporting and database management.
+- Backup and administrative functionality.
 
-\<p align="center">
-&#x20; \<strong>Dashboard Components & Data Visualization\</strong>\<br>
-&#x20; \<img src="README-images/Radiotrack_widgets.png" alt="RadioTrack dashboard widgets and visualizations" width="90%">
-\</p>
+**Dashboard Components & Data Visualization**
 
-**Technology:** Python, Streamlit, SQLite, Docker, and related reporting and data-management tools.
+![RadioTrack dashboard widgets](README-images/Radiotrack_widgets.png)
 
-RadioTrack represents my experience developing software for practical organizational needs, where reliability, clear information, and straightforward workflows matter.
+**Technology:** Python, Streamlit, SQLite, Docker, and supporting reporting and data-management tools.
 
-Repository: `RunicAudio/MCC_RadioTrack`
+RadioTrack represents my experience developing software for a specific organizational environment, where clear workflows, accountability, and reliable access to information are important.
+
+**Repository:** [RunicAudio/MCC_RadioTrack](https://github.com/RunicAudio/MCC_RadioTrack)
 
 ---
 
-### 3. Maine Bread of Life — Volunteer Web Development
+## 3. Maine Bread of Life — Volunteer Web Development
 
-\<p align="center">
-&#x20; \<img src="README-images/MaineBreadOfLife.png" alt="Maine Bread of Life website" width="90%">
-\</p>
+![Maine Bread of Life website](README-images/MaineBreadOfLife.png)
 
 One of the projects I value most is my volunteer web-development work for **Maine Bread of Life**.
 
-I contribute to the organization's website and digital presence to help support its work serving people experiencing homelessness and members of underserved populations in Maine.
+Maine Bread of Life is a community organization in Augusta, Maine. I contribute to its website and digital presence to help support its work serving people experiencing homelessness and members of underserved populations in Maine.
 
-This is an opportunity to apply my development skills outside of personal and academic projects. A website can be an important point of access for people looking for services, information, community resources, or ways to get involved.
+This project gives me the opportunity to apply my development skills beyond personal and academic work. A website can be an important point of access for people looking for services, community resources, information, or ways to get involved.
 
-My work focuses on maintaining and improving the website so that information is accessible, useful, and presented clearly.
+My contributions focus on maintaining and improving the website so that information is accessible, useful, and clearly presented.
 
-\<p align="center">
-&#x20; \<strong>ART's House\</strong>\<br>
-&#x20; \<img src="README-images/MaineBreadOfLife_ARTS-House.png" alt="Maine Bread of Life ART's House" width="90%">
-\</p>
+**ART's House**
 
-**Areas of contribution include:**
+![Maine Bread of Life ART's House](README-images/MaineBreadOfLife_ARTS-House.png)
+
+### Areas of Contribution
 
 - Website development and maintenance.
 - Responsive design and presentation.
 - Clear organization of service information.
 - Accessibility and usability improvements.
-- Supporting the organization's online visibility.
+- Supporting the organization's online presence.
 
-Website: mainebreadoflife.org
-Repository: `RunicAudio/maineBreadOfLife`
+**Website:** [mainebreadoflife.org](https://mainebreadoflife.org)
+**Repository:** [RunicAudio/maineBreadOfLife](https://github.com/RunicAudio/maineBreadOfLife)
 
 I consider this work an important part of my development journey because it connects technical skills with a direct community benefit.
 
 ---
 
-### 4. RunicAudio — Independent Development & Creative Technology
+## 4. RunicAudio — Independent Development & Creative Technology
 
-\<p align="center">
-&#x20; \<img src="README-images/BrandLogo.JPG" alt="RunicAudio brand identity" width="75%">
-\</p>
+![RunicAudio brand identity](README-images/BrandLogo.JPG)
 
 RunicAudio is the identity that brings my independent projects together.
 
-The goal is to continue developing software and creative tools that connect music, technology, and practical problem solving. While BRAGI is currently the central music-technology project, the broader direction includes audio software, music-production workflows, web applications, and other tools for creative and professional use.
+The goal is to develop software and creative tools that connect music, technology, and practical problem solving. BRAGI is currently the central music-technology project, but the broader direction includes audio software, music-production workflows, web applications, and tools for creative use.
 
-The RunicAudio identity is intended to grow alongside that work, providing a consistent home for projects that might otherwise seem unrelated.
+RunicAudio gives these projects a shared home while allowing each one to develop around its own purpose.
 
 ---
 
-## Additional Development Work
+# Additional Development Work
 
-Alongside the four main projects, I have worked on several other applications, tools, and development experiments.
+Alongside the featured projects, I have worked on other applications, tools, and development experiments.
 
 ### MPC Plugin Builder SDK
 
-A development toolkit focused on creating instrument and effect plugins for Akai MPC standalone hardware. The project explores plugin architecture, DSP implementation, build tooling, and workflows that make custom music-production tools more accessible.
+A development toolkit focused on creating instrument and effect plugins for Akai MPC standalone hardware. The project explores plugin architecture, digital signal processing, build tooling, and custom music-production workflows.
 
-Repository: `RunicAudio/mpc-plugin-builder-sdk`
+**Repository:** [RunicAudio/mpc-plugin-builder-sdk](https://github.com/RunicAudio/mpc-plugin-builder-sdk)
 
 ### MatchPatch
 
-A guitar-technology project focused on measuring and matching preset loudness for Line 6 Helix processors. It addresses a practical problem musicians encounter when switching between sounds: inconsistent volume levels.
+A guitar-technology application focused on measuring and matching preset loudness for Line 6 Helix processors. It addresses a practical problem musicians encounter when switching between sounds: inconsistent volume levels.
 
-Repository: `RunicAudio/MatchPatch`
+**Repository:** [RunicAudio/MatchPatch](https://github.com/RunicAudio/MatchPatch)
 
 ### Recreation Inventory Application
 
-A web-based inventory management application developed to support recreation department operations, including equipment tracking, user management, reporting, and administrative workflows.
+A web-based inventory management application developed for the MCC Windham Recreation Department. It includes equipment tracking, user management, reporting, and administrative workflows.
 
-Repository: `RunicAudio/RecreationInventoryApp`
+**Repository:** [RunicAudio/RecreationInventoryApp](https://github.com/RunicAudio/RecreationInventoryApp)
 
-### Other Projects
-
-My repositories also include coursework, smaller programming projects, experiments, and earlier development work. These projects form part of my progression as a developer and provide experience across different technologies and problem domains.
+My other repositories include coursework, programming exercises, experiments, and earlier development projects. Together, they document my progression as a developer and my experience working across different technologies and problem domains.
 
 ---
 
-## Technical Interests & Tools
+# Technical Interests & Tools
 
-My work spans several areas of development.
+My work spans several areas of software and creative technology.
 
-| Area                  | Technologies & Interests                                         |
-| --------------------- | ---------------------------------------------------------------- |
-| Programming           | Python, JavaScript, HTML, CSS, C++                               |
-| Desktop Applications  | Flet, application architecture, UI development                   |
-| Web Development       | Responsive design, frontend development, website maintenance     |
-| Audio & DSP           | Digital signal processing, pitch detection, audio analysis, MIDI |
-| Music Technology      | Music software, plugin development, music theory systems         |
-| Data & Storage        | SQLite, database design, data management                         |
-| Visualization         | Streamlit, dashboards, reporting                                 |
-| Development Practices | Git, GitHub, automated testing, documentation, debugging         |
-| Deployment            | Docker, packaging, build automation                              |
+| Area | Technologies & Interests |
+|---|---|
+| Programming | Python, JavaScript, HTML, CSS, C++ |
+| Desktop Applications | Flet, application architecture, interface development |
+| Web Development | Responsive design, frontend development, website maintenance |
+| Audio & DSP | Digital signal processing, pitch detection, audio analysis, MIDI |
+| Music Technology | Music software, plugin development, music theory systems |
+| Data & Storage | SQLite, database design, data management |
+| Visualization | Streamlit, dashboards, reporting |
+| Development Practices | Git, GitHub, automated testing, documentation, debugging |
+| Deployment | Docker, application packaging, build automation |
 
-I am particularly interested in the technical side of music software: how audio is captured and processed, how musical information can be represented in software, and how those systems can be turned into useful tools for musicians.
+I am particularly interested in the technical side of music software: how audio is captured and processed, how musical information can be represented in software, and how those systems can become useful tools for musicians.
 
 ---
 
-## Education & Direction
+# Education & Direction
 
-I am currently studying Music Technology at UMA while continuing to develop as a guitarist, musician, and software developer.
+I am currently studying **Music Technology at the University of Maine at Augusta**, while continuing to develop as a guitarist, musician, and software developer.
 
 My musical background strongly influences the software I build. Working with instruments, audio equipment, music production, and performance gives me practical problems to explore through development.
 
@@ -232,10 +211,10 @@ My long-term goal is to combine musical knowledge and technical development into
 
 ---
 
-## Connect & Explore
+# Connect & Explore
 
 RunicAudio is an evolving collection of projects, experiments, and practical software development.
 
-The repositories highlighted above represent the work I am most actively interested in building, improving, and sharing. I will continue updating them as projects develop and new ideas become working applications.
+The repositories highlighted here represent the work I am most interested in building, improving, and sharing. I intend to keep developing these projects while exploring new ways to connect music, technology, and software.
 
-\<p align="center">   \<strong>RunicAudio\</strong>\<br>   Music, technology, and software built with purpose. \</p>
+**Music, technology, and software built with purpose.**
