@@ -1,7 +1,7 @@
 ﻿# <center>👋 Hi, I'm Arty (RunicAudio)</center>
 
 <p align="center">
-  <img src="README-images/readme2.JPG" alt="Arty's Photo" width="300"/>
+  <img src="README-images/amber.png" alt="BRAND LOGO" width="300"/>
 </p>
 
 ## 🎛️ Lead Web Developer (Bread of Life) | MIT Brave Behind Bars TA | Music Tech & CIS Student | Audio Software Dev
@@ -28,24 +28,28 @@ My journey is proof that it is never too late to learn, adapt, and build a meani
 ## 🚀 Key Projects & Roles
 
 ### 🏛️ Community & Educational Leadership
-* **[MIT Brave Behind Bars](https://bravebehindbars.org/) (Teaching Assistant):** Mentoring adult learners in practical web development, digital skills, and programming fundamentals to assist with re-entry and life transformation.
-* **[Maine Bread of Life](https://mainebreadoflife.org/) (Lead Web Developer):** Building and maintaining the primary platform for local food security outreach in Augusta, ME ([BOL Repository](https://github.com/RunicAudio/maineBreadOfLife)).
-* **[Augusta Downtown Alliance](https://augustadowntown.com/) (Web Development):** Supporting downtown revitalization and digital presence for local businesses and community development ([ADA Repository](https://github.com/RunicAudio/augusta_downtown_alliance.git)).
+
+- **[MIT Brave Behind Bars](https://bravebehindbars.org/) (Teaching Assistant):** Mentoring adult learners in practical web development, digital skills, and programming fundamentals to assist with re-entry and life transformation.
+- **[Maine Bread of Life](https://mainebreadoflife.org/) (Lead Web Developer):** Building and maintaining the primary platform for local food security outreach in Augusta, ME ([BOL Repository](https://github.com/RunicAudio/maineBreadOfLife)).
+- **[Augusta Downtown Alliance](https://augustadowntown.com/) (Web Development):** Supporting downtown revitalization and digital presence for local businesses and community development ([ADA Repository](https://github.com/RunicAudio/augusta_downtown_alliance.git)).
 
 ### 🎛️ Audio Engineering & Educational Apps in Development
-* **Educational Tools:** Creating interactive software and curricula designed to help non-traditional learners and adult students build real-world coding skills.
-* **Audio Engineering & DSP:** Prototyping custom audio plugins, virtual instruments, and digital signal processing (DSP) algorithms in C++ to assist musicians and creators.
+
+- **Educational Tools:** Creating interactive software and curricula designed to help non-traditional learners and adult students build real-world coding skills.
+- **Audio Engineering & DSP:** Prototyping custom audio plugins, virtual instruments, and digital signal processing (DSP) algorithms in C++ to assist musicians and creators.
 
 ---
 
 ## 🛠 Tech Stack & Tools
 
 ### Software Engineering & Web
+
 - **Languages:** Python, C++, JavaScript, HTML5, CSS3, SQL, Bash
 - **Frameworks & Libraries:** Flask, Django, Streamlit, Flet, Node.js, Bootstrap, Jinja, Vite
 - **Tools & Workflow:** Git & GitHub, Linux, Visual Studio Code
 
 ### Audio & Music Technology
+
 - **Tech & Frameworks:** C++, JUCE, Max/MSP, Digital Signal Processing (DSP), Aubio, SoundDevice
 - **Production:** Recording, Mixing, Audio Production, DAWs, MIDI, Music Theory
 
