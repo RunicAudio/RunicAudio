@@ -1,4 +1,6 @@
-﻿![RunicAudio application logo](README-images/AppLogo.png)
+﻿<p align="center">
+  <img src="README-images/AppLogo.png" alt="RunicAudio application logo" width="140">
+</p>
 
 # RunicAudio
 
@@ -31,7 +33,9 @@ These projects represent the main direction of my work and the areas I am most i
 
 ## 1. BRAGI — Music Practice & Ear Training
 
-![BRAGI home screen](README-images/Bragi_home.png)
+<p align="center">
+  <img src="README-images/Bragi_home.png" alt="BRAGI home screen" width="700">
+</p>
 
 **BRAGI** is a desktop music-practice application designed to help guitarists and other fretted-string players develop their musical understanding through active practice.
 
@@ -51,19 +55,25 @@ The application brings live audio input, pitch detection, music theory, ear trai
 
 **Live Instrument Trainer**
 
-![BRAGI live trainer](README-images/Bragi_trainer.png)
+<p align="center">   <img src="README-images/Bragi_trainer.png" alt="BRAGI live trainer" width="700"> </p>
 
 **Chromatic Tuner**
 
-![BRAGI chromatic tuner](README-images/Bragi_tuner.png)
+<p align="center">
+  <img src="README-images/Bragi_tuner.png" alt="BRAGI chromatic tuner" width="700">
+</p>
 
 **Ear Training**
 
-![BRAGI ear training](README-images/Bragi_ear_training.png)
+<p align="center">
+  <img src="README-images/Bragi_ear_training.png" alt="BRAGI ear training" width="700">
+</p>
 
 **Practice Analytics**
 
-![BRAGI analytics](README-images/Bragi_analytics.png)
+<p align="center">
+  <img src="README-images/Bragi_ear_training.png" alt="BRAGI ear training" width="700">
+</p>
 
 **Technology:** Python, Flet, NumPy, SciPy, SoundDevice, PortAudio, SQLite, and pytest.
 
@@ -75,7 +85,7 @@ BRAGI is one of my largest ongoing projects. It gives me the opportunity to work
 
 ## 2. RadioTrack — Radio Equipment & Inventory Management
 
-![RadioTrack dashboard](README-images/RadioTrack_Dashboard.png)
+<p align="center">   <img src="README-images/RadioTrack_Dashboard.png" alt="RadioTrack dashboard" width="700"> </p>
 
 **RadioTrack** is an equipment and inventory management application developed around the operational needs of the Maine Department of Corrections.
 
@@ -93,7 +103,9 @@ The project focuses on making equipment information easier to organize, monitor,
 
 **Dashboard Components & Data Visualization**
 
-![RadioTrack dashboard widgets](README-images/Radiotrack_widgets.png)
+<p align="center">
+  <img src="README-images/Radiotrack_widgets.png" alt="RadioTrack dashboard widgets" width="700">
+</p>
 
 **Technology:** Python, Streamlit, SQLite, Docker, and supporting reporting and data-management tools.
 
@@ -105,7 +117,7 @@ RadioTrack represents my experience developing software for a specific organizat
 
 ## 3. Maine Bread of Life — Volunteer Web Development
 
-![Maine Bread of Life website](README-images/MaineBreadOfLife.png)
+<p align="center">   <img src="README-images/MaineBreadOfLife.png" alt="Maine Bread of Life website" width="700"> </p>
 
 One of the projects I value most is my volunteer web-development work for **Maine Bread of Life**.
 
@@ -117,7 +129,7 @@ My contributions focus on maintaining and improving the website so that informat
 
 **ART's House**
 
-![Maine Bread of Life ART's House](README-images/MaineBreadOfLife_ARTS-House.png)
+<p align="center">   <img src="README-images/MaineBreadOfLife_ARTS-House.png" alt="Maine Bread of Life ART's House" width="700"> </p>
 
 ### Areas of Contribution
 
@@ -136,7 +148,7 @@ I consider this work an important part of my development journey because it conn
 
 ## 4. RunicAudio — Independent Development & Creative Technology
 
-![RunicAudio brand identity](README-images/BrandLogo.JPG)
+<p align="center">   <img src="README-images/BrandLogo.JPG" alt="RunicAudio brand identity" width="500"> </p>
 
 RunicAudio is the identity that brings my independent projects together.
 
@@ -176,17 +188,17 @@ My other repositories include coursework, programming exercises, experiments, an
 
 My work spans several areas of software and creative technology.
 
-| Area | Technologies & Interests |
-|---|---|
-| Programming | Python, JavaScript, HTML, CSS, C++ |
-| Desktop Applications | Flet, application architecture, interface development |
-| Web Development | Responsive design, frontend development, website maintenance |
-| Audio & DSP | Digital signal processing, pitch detection, audio analysis, MIDI |
-| Music Technology | Music software, plugin development, music theory systems |
-| Data & Storage | SQLite, database design, data management |
-| Visualization | Streamlit, dashboards, reporting |
-| Development Practices | Git, GitHub, automated testing, documentation, debugging |
-| Deployment | Docker, application packaging, build automation |
+| Area                  | Technologies & Interests                                         |
+| --------------------- | ---------------------------------------------------------------- |
+| Programming           | Python, JavaScript, HTML, CSS, C++                               |
+| Desktop Applications  | Flet, application architecture, interface development            |
+| Web Development       | Responsive design, frontend development, website maintenance     |
+| Audio & DSP           | Digital signal processing, pitch detection, audio analysis, MIDI |
+| Music Technology      | Music software, plugin development, music theory systems         |
+| Data & Storage        | SQLite, database design, data management                         |
+| Visualization         | Streamlit, dashboards, reporting                                 |
+| Development Practices | Git, GitHub, automated testing, documentation, debugging         |
+| Deployment            | Docker, application packaging, build automation                  |
 
 I am particularly interested in the technical side of music software: how audio is captured and processed, how musical information can be represented in software, and how those systems can become useful tools for musicians.
 
