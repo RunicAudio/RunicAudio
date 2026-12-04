@@ -1,5 +1,5 @@
 ﻿<p align="center">
-  <img src="README-images/AppLogo.png" alt="RunicAudio application logo" width="140">
+  <img src="README-images/AppLogo.png" alt="RunicAudio application logo" width="240">
 </p>
 
 # RunicAudio
@@ -34,7 +34,7 @@ These projects represent the main direction of my work and the areas I am most i
 ## 1. BRAGI — Music Practice & Ear Training
 
 <p align="center">
-  <img src="README-images/Bragi_home.png" alt="BRAGI home screen" width="700">
+  <img src="README-images/Bragi_home.png" alt="BRAGI home screen" width="600">
 </p>
 
 **BRAGI** is a desktop music-practice application designed to help guitarists and other fretted-string players develop their musical understanding through active practice.
@@ -55,24 +55,24 @@ The application brings live audio input, pitch detection, music theory, ear trai
 
 **Live Instrument Trainer**
 
-<p align="center">   <img src="README-images/Bragi_trainer.png" alt="BRAGI live trainer" width="700"> </p>
+<p align="center">   <img src="README-images/Bragi_trainer.png" alt="BRAGI live trainer" width="600"> </p>
 
 **Chromatic Tuner**
 
 <p align="center">
-  <img src="README-images/Bragi_tuner.png" alt="BRAGI chromatic tuner" width="700">
+  <img src="README-images/Bragi_tuner.png" alt="BRAGI chromatic tuner" width="600">
 </p>
 
 **Ear Training**
 
 <p align="center">
-  <img src="README-images/Bragi_ear_training.png" alt="BRAGI ear training" width="700">
+  <img src="README-images/Bragi_ear_training.png" alt="BRAGI ear training" width="600">
 </p>
 
 **Practice Analytics**
 
 <p align="center">
-  <img src="README-images/Bragi_ear_training.png" alt="BRAGI ear training" width="700">
+  <img src="README-images/Bragi_ear_training.png" alt="BRAGI ear training" width="600">
 </p>
 
 **Technology:** Python, Flet, NumPy, SciPy, SoundDevice, PortAudio, SQLite, and pytest.
@@ -85,7 +85,7 @@ BRAGI is one of my largest ongoing projects. It gives me the opportunity to work
 
 ## 2. RadioTrack — Radio Equipment & Inventory Management
 
-<p align="center">   <img src="README-images/RadioTrack_Dashboard.png" alt="RadioTrack dashboard" width="700"> </p>
+<p align="center">   <img src="README-images/RadioTrack_Dashboard.png" alt="RadioTrack dashboard" width="600"> </p>
 
 **RadioTrack** is an equipment and inventory management application developed around the operational needs of the Maine Department of Corrections.
 
@@ -104,7 +104,7 @@ The project focuses on making equipment information easier to organize, monitor,
 **Dashboard Components & Data Visualization**
 
 <p align="center">
-  <img src="README-images/Radiotrack_widgets.png" alt="RadioTrack dashboard widgets" width="700">
+  <img src="README-images/Radiotrack_widgets.png" alt="RadioTrack dashboard widgets" width="600">
 </p>
 
 **Technology:** Python, Streamlit, SQLite, Docker, and supporting reporting and data-management tools.
@@ -117,7 +117,7 @@ RadioTrack represents my experience developing software for a specific organizat
 
 ## 3. Maine Bread of Life — Volunteer Web Development
 
-<p align="center">   <img src="README-images/MaineBreadOfLife.png" alt="Maine Bread of Life website" width="700"> </p>
+<p align="center">   <img src="README-images/MaineBreadOfLife.png" alt="Maine Bread of Life website" width="600"> </p>
 
 One of the projects I value most is my volunteer web-development work for **Maine Bread of Life**.
 
@@ -129,7 +129,7 @@ My contributions focus on maintaining and improving the website so that informat
 
 **ART's House**
 
-<p align="center">   <img src="README-images/MaineBreadOfLife_ARTS-House.png" alt="Maine Bread of Life ART's House" width="700"> </p>
+<p align="center">   <img src="README-images/MaineBreadOfLife_ARTS-House.png" alt="Maine Bread of Life ART's House" width="600"> </p>
 
 ### Areas of Contribution
 
